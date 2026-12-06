@@ -8,25 +8,25 @@
 
 - **Ngày cập nhật:** 2026-12-06
 - **Module đang học:** `01-intro` — Introduction to Machine Learning
-- **Đã xong hôm nay (Buổi 1):**
+- **Đã xong hôm nay (Buổi 1 & Buổi 2):**
   - Thiết lập repo cá nhân `ml-zoomcamp-journey`, `.gitignore`, `README.md`, khung `01-intro` và push lên GitHub (`main`).
-  - Hoàn thành đọc & ghi chú (trên Notion): `1.1 Introduction to ML` & `1.2 ML vs Rule-Based Systems`.
-- **Việc cần làm buổi tiếp theo (Buổi 2):**
-  1. Đọc tiếp `1.3 Supervised ML`, `1.4 CRISP-DM`, `1.5 Model Selection` trong `machine-learning-zoomcamp/01-intro/`.
-  2. Điền tóm tắt ngắn vào `01-intro/notes.md` (hoặc đồng bộ ý chính từ Notion).
-  3. Cài đặt môi trường `.venv` và thư viện Python (`jupyter`, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`).
+  - Hoàn thành lý thuyết `1.1` → `1.5` (ML vs Rules, Supervised ML, CRISP-DM, Model Selection).
+  - Cài xong `.venv` (Python 3.14.6), thư viện ML (`jupyter`, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`) và chạy thử thành công trong Jupyter Notebook.
+- **Việc cần làm buổi tiếp theo (Buổi 3):**
+  1. Thực hành `1.7 Introduction to NumPy` (vừa xem `07-numpy.md` / video vừa chạy code).
+  2. Thực hành `1.8 Linear Algebra Refresher` (nhân vector, nhân ma trận).
 
 ---
 
 ## Lộ trình chi tiết — Tuần 1: `01-intro`
 
-- [x] **Buổi 1 (Hôm nay — Setup & Khái niệm cơ bản):**
+- [x] **Buổi 1 (Setup & Khái niệm cơ bản):**
   - [x] Khởi tạo repo & cấu trúc thư mục học tập
   - [x] Đọc `1.1` What is ML & `1.2` ML vs Rule-Based Systems
-- [ ] **Buổi 2 (Quy trình dự án & Môi trường):**
-  - [ ] Đọc `1.3` Supervised ML, `1.4` CRISP-DM, `1.5` Model Selection
-  - [ ] Đọc `1.6` Setting up the Environment & cài `.venv` trên máy
-  - [ ] Cập nhật `01-intro/notes.md`
+- [x] **Buổi 2 (Quy trình dự án & Môi trường):**
+  - [x] Đọc `1.3` Supervised ML, `1.4` CRISP-DM, `1.5` Model Selection
+  - [x] Cài `.venv` trên máy & cấu hình chạy được Jupyter Notebook trong VS Code
+  - [ ] Đồng bộ thêm tóm tắt vào `01-intro/notes.md` (nếu cần)
 - [ ] **Buổi 3 (NumPy & Đại số tuyến tính):**
   - [ ] Thực hành `1.7` Introduction to NumPy
   - [ ] Thực hành `1.8` Linear Algebra Refresher (vector, matrix multiplication)
