@@ -4,6 +4,7 @@ Hành trình tự học Applied Data Science & Machine Learning Engineering theo
 
 - **Repo cá nhân:** https://github.com/xuannhj/ml-zoomcamp-journey
 - **Khóa học gốc:** https://github.com/DataTalksClub/machine-learning-zoomcamp
+- **Kế hoạch & Nhật ký học tập:** [STUDY_PLAN.md](STUDY_PLAN.md)
 
 ## Tiến độ các Module
 
