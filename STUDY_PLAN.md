@@ -10,19 +10,19 @@
 - **Module đang học:** `01-intro` — Introduction to Machine Learning
 - **Đã xong hôm nay (Buổi 1):**
   - Thiết lập repo cá nhân `ml-zoomcamp-journey`, `.gitignore`, `README.md`, khung `01-intro` và push lên GitHub (`main`).
-  - Bắt đầu đọc lý thuyết nền tảng: `1.1 Introduction to ML` & `1.2 ML vs Rule-Based Systems`.
+  - Hoàn thành đọc & ghi chú (trên Notion): `1.1 Introduction to ML` & `1.2 ML vs Rule-Based Systems`.
 - **Việc cần làm buổi tiếp theo (Buổi 2):**
   1. Đọc tiếp `1.3 Supervised ML`, `1.4 CRISP-DM`, `1.5 Model Selection` trong `machine-learning-zoomcamp/01-intro/`.
-  2. Điền tóm tắt ngắn vào `01-intro/notes.md`.
+  2. Điền tóm tắt ngắn vào `01-intro/notes.md` (hoặc đồng bộ ý chính từ Notion).
   3. Cài đặt môi trường `.venv` và thư viện Python (`jupyter`, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`).
 
 ---
 
 ## Lộ trình chi tiết — Tuần 1: `01-intro`
 
-- [ ] **Buổi 1 (Hôm nay — Setup & Khái niệm cơ bản):**
+- [x] **Buổi 1 (Hôm nay — Setup & Khái niệm cơ bản):**
   - [x] Khởi tạo repo & cấu trúc thư mục học tập
-  - [ ] Đọc `1.1` What is ML & `1.2` ML vs Rule-Based Systems
+  - [x] Đọc `1.1` What is ML & `1.2` ML vs Rule-Based Systems
 - [ ] **Buổi 2 (Quy trình dự án & Môi trường):**
   - [ ] Đọc `1.3` Supervised ML, `1.4` CRISP-DM, `1.5` Model Selection
   - [ ] Đọc `1.6` Setting up the Environment & cài `.venv` trên máy
