@@ -6,15 +6,15 @@
 
 ## Trạng thái hiện tại (Current Checkpoint)
 
-- **Ngày cập nhật:** 2026-12-06
+- **Ngày cập nhật:** 2026-12-07
 - **Module đang học:** `01-intro` — Introduction to Machine Learning
-- **Đã xong hôm nay (Buổi 1 & Buổi 2):**
-  - Thiết lập repo cá nhân `ml-zoomcamp-journey`, `.gitignore`, `README.md`, khung `01-intro` và push lên GitHub (`main`).
-  - Hoàn thành lý thuyết `1.1` → `1.5` (ML vs Rules, Supervised ML, CRISP-DM, Model Selection).
-  - Cài xong `.venv` (Python 3.14.6), thư viện ML (`jupyter`, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`) và chạy thử thành công trong Jupyter Notebook.
-- **Việc cần làm buổi tiếp theo (Buổi 3):**
-  1. Thực hành `1.7 Introduction to NumPy` (vừa xem `07-numpy.md` / video vừa chạy code).
-  2. Thực hành `1.8 Linear Algebra Refresher` (nhân vector, nhân ma trận).
+- **Đã xong hôm nay (Buổi 3 — Lý thuyết):**
+  - Học kỹ lý thuyết `1.7 Introduction to NumPy` (tạo mảng, mảng 2D, random & `seed`, element-wise, comparison/lọc điều kiện, summarizing).
+  - Học lý thuyết `1.8 Linear Algebra Refresher` (vector, dot product, nhân ma trận, ma trận đơn vị `I`, nghịch đảo `inv`).
+- **Việc cần làm buổi tiếp theo (Ôn tập & Thực hành 1.7–1.8 → 1.9):**
+  1. Đọc lại `07-numpy.md`, `08-linear-algebra.md` (nhất là phần cuối 1.8) + xem tài liệu đính kèm (như [matrixmultiplication.xyz](http://matrixmultiplication.xyz/)).
+  2. Chạy thử/tự code lại trong notebook (`07-numpy.ipynb` và `08-linear-algebra.ipynb`) rồi nhắn anh check lại kiến thức.
+  3. Sau khi chắc `1.7` & `1.8` thì sang **Buổi 4: `1.9 Introduction to Pandas`**.
 
 ---
 
